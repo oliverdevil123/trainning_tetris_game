@@ -1,0 +1,4 @@
+pip install pygame numpy
+python tetris_game.py        # chơi bằng tay
+python ai_train.py          # huấn luyện agent (headless)
+python tetris_game.py ai    # chạy game với agent đã học (chế độ tự chơi)
